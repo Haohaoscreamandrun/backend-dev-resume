@@ -16,14 +16,8 @@
  * @property {string} GITHUB_PROFILE_URL
  * @property {string} ONLINE_RESUME_URL
  * @property {string} CV_FILE_NAME
- * @property {string} PLMS_DEMO_URL
- * @property {string} PLMS_GITHUB_URL
- * @property {string} PLMS_BACKEND_STRUCTURE_IMG
- * @property {string} TAIPEI_DAY_TRIP_DEMO_URL
- * @property {string} TAIPEI_DAY_TRIP_GITHUB_URL
- * @property {string} WEATHER_APP_DEMO_URL
- * @property {string} WEATHER_APP_GITHUB_URL
- * @property {string} WEATHER_APP_SCREENSHOT_IMG
+ * @property {string} COMPLIANCE_AGENT_DEMO_URL
+ * @property {string} COMPLIANCE_AGENT_GITHUB_URL
  * @property {Readonly<Record<string, string>>} PROFILE_LINKS
  * @property {Readonly<Record<string, string>>} PROJECT_LINKS
  * @property {Readonly<Record<string, string>>} RESOURCE_PATHS
@@ -71,19 +65,9 @@
   // ==========================================
   // Project URLs
   // ==========================================
-  // Parking Lot Management System (PLMS)
-  const PLMS_DEMO_URL = "https://parkinglot.haohaoscreamandrun.online/";
-  const PLMS_GITHUB_URL = "https://github.com/Haohaoscreamandrun/ParkingLotManagementSystem";
-  const PLMS_BACKEND_STRUCTURE_IMG = "./src/backend-structure.png";
-
-  // Taipei Day Trip
-  const TAIPEI_DAY_TRIP_DEMO_URL = "https://taipeidaytrip.haohaoscreamandrun.online/";
-  const TAIPEI_DAY_TRIP_GITHUB_URL = "https://github.com/Haohaoscreamandrun/WehelpStage2";
-
-  // Weather Forecast App
-  const WEATHER_APP_DEMO_URL = "https://wehelp-groupproject.onrender.com/";
-  const WEATHER_APP_GITHUB_URL = "https://github.com/Haohaoscreamandrun/Wehelp_GroupProject";
-  const WEATHER_APP_SCREENSHOT_IMG = "./src/weather_app_screenshot.png";
+  // Compliance Agent
+  const COMPLIANCE_AGENT_DEMO_URL = "https://compliance-agent.j842671395.workers.dev/";
+  const COMPLIANCE_AGENT_GITHUB_URL = "https://github.com/Haohaoscreamandrun/compliance_agent";
 
   // ==========================================
   // Grouped Dictionaries
@@ -98,18 +82,12 @@
   });
 
   const PROJECT_LINKS = Object.freeze({
-    PLMS_DEMO: PLMS_DEMO_URL,
-    PLMS_GITHUB: PLMS_GITHUB_URL,
-    TAIPEI_DAY_TRIP_DEMO: TAIPEI_DAY_TRIP_DEMO_URL,
-    TAIPEI_DAY_TRIP_GITHUB: TAIPEI_DAY_TRIP_GITHUB_URL,
-    WEATHER_APP_DEMO: WEATHER_APP_DEMO_URL,
-    WEATHER_APP_GITHUB: WEATHER_APP_GITHUB_URL,
+    COMPLIANCE_AGENT_DEMO: COMPLIANCE_AGENT_DEMO_URL,
+    COMPLIANCE_AGENT_GITHUB: COMPLIANCE_AGENT_GITHUB_URL,
   });
 
-  const RESOURCE_PATHS = Object.freeze({
-    PLMS_BACKEND_STRUCTURE: PLMS_BACKEND_STRUCTURE_IMG,
-    WEATHER_APP_SCREENSHOT: WEATHER_APP_SCREENSHOT_IMG,
-  });
+  /** @type {Readonly<Record<string, string>>} */
+  const RESOURCE_PATHS = Object.freeze({});
 
   // ==========================================
   // Unified Key Mappings for DOM Data Binding
@@ -282,14 +260,8 @@
     GITHUB_PROFILE_URL,
     ONLINE_RESUME_URL,
     CV_FILE_NAME,
-    PLMS_DEMO_URL,
-    PLMS_GITHUB_URL,
-    PLMS_BACKEND_STRUCTURE_IMG,
-    TAIPEI_DAY_TRIP_DEMO_URL,
-    TAIPEI_DAY_TRIP_GITHUB_URL,
-    WEATHER_APP_DEMO_URL,
-    WEATHER_APP_GITHUB_URL,
-    WEATHER_APP_SCREENSHOT_IMG,
+    COMPLIANCE_AGENT_DEMO_URL,
+    COMPLIANCE_AGENT_GITHUB_URL,
     PROFILE_LINKS,
     PROJECT_LINKS,
     RESOURCE_PATHS,

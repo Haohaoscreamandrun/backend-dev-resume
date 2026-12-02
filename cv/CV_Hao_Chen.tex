@@ -17,7 +17,7 @@
     colorlinks=true,
     linkcolor=linkblue,
     urlcolor=linkblue,
-    pdftitle={Hao Chen - Curriculum Vitae},
+    pdftitle={Hao Chen - Full-Stack \& Applied AI Engineer CV},
     pdfauthor={Hao Chen},
     pdfpagemode=UseNone
 }
@@ -76,7 +76,8 @@
 %     HEADER (Centered, matching hao-chen-style layout)
 % ============================================================
 \begin{center}
-    {\fontsize{22pt}{25pt}\bfseries\color{maindark} Hao Chen}\\[3pt]
+    {\fontsize{22pt}{25pt}\bfseries\color{maindark} Hao Chen}\\[2pt]
+    {\normalsize\bfseries\color{subgray} Full-Stack \& Applied AI Engineer (Python / TypeScript / Agentic Systems)}\\[2pt]
     {\footnotesize\color{subgray} Taipei, Taiwan}\\[2pt]
     {\footnotesize\color{subgray} \href{mailto:J842671395@gmail.com}{J842671395@gmail.com} \hspace{0.5em}$|$\hspace{0.5em} \href{https://www.linkedin.com/in/hao-chen-804a8315a/}{LinkedIn} \hspace{0.5em}$|$\hspace{0.5em} \href{https://github.com/Haohaoscreamandrun}{GitHub} \hspace{0.5em}$|$\hspace{0.5em} \href{https://haohaoscreamandrun.github.io/backend-dev-resume/}{Portfolio}}
 \end{center}
@@ -86,17 +87,32 @@
 % ============================================================
 %     PROFILE STATEMENT
 % ============================================================
-\noindent\small{\color{maindark} Full-Stack Software Engineer with 2+ years of production web engineering experience, complemented by 5+ years of enterprise project execution and industrial data analysis. Architected high-throughput browser-to-cloud data transfer systems and reactive visual comparison tools supporting Google Camera 3A across Angular Signals, TypeScript, Python gRPC, and WebUSB, reducing data transfer latency by \textbf{76\%--81\%}. Certified \textbf{Google TypeScript Readability} reviewer with professional expertise spanning modern reactive frontend interfaces, distributed RPC services, and cloud architectures.}
+\noindent\small{\color{maindark} Full-Stack \& Applied AI Engineer with 2+ years of production web and distributed systems experience supporting Google Camera 3A platforms (Angular, TypeScript, Python gRPC, WebUSB), complemented by 5+ years of enterprise regulatory compliance and industrial data analysis. Architected and deployed \textbf{Compliance Agent}, a live multi-tenant, citation-grounded agentic AI workspace (Google Gemini, FastAPI, PostgreSQL 16 JSONB, Angular 19, Cloudflare Workers/Containers/R2) verified by automated offline and live VLM benchmarks (\textbf{100\% clause recall}, \textbf{1.00 GHS F1}). Reduced production camera data transfer latency by \textbf{76\%--81\%} and earned \textbf{Google TypeScript Readability} certification.}
 
 % ============================================================
 %     CORE COMPETENCIES
 % ============================================================
 \section{Core Competencies}
 \begin{itemize}
-    \item \textbf{Languages}: TypeScript, Python 3, JavaScript (ES6+), SQL (MySQL), HTML5 / CSS3, R.
-    \item \textbf{Frontend \& Web Systems}: Angular (Signals, CDK), RxJS, WebUSB / WebADB API, IndexedDB, Semantic CSS / Bootstrap, OpenCV.js / Tesseract.js.
-    \item \textbf{Backend \& Distributed}: Python (gRPC, FastAPI), Protocol Buffers (v3), Concurrent I/O, MySQL (Spatial Indexing), Redis, OAuth 2.0 / JWT.
-    \item \textbf{Cloud, DevOps \& Tools}: AWS (EC2, RDS, S3, CloudFront), Docker / Nginx, Linux (Ubuntu), Bazel, Git / Gerrit, Automated Test Suites.
+    \item \textbf{AI \& Agentic Systems}: Two-Phase Agentic Tool Orchestration, Multimodal Document Parsing (Google Gemini, \texttt{google-genai}), Constrained Structured Decoding (Pydantic \texttt{response\_schema}), Visual Grounding (\texttt{box\_2d}), LLM Failover \& Automated Evals, Deterministic Cascade Diffing.
+    \item \textbf{Backend, Data \& RPC}: Python 3 (FastAPI, gRPC, Pydantic, SQLAlchemy 2.0 \texttt{asyncpg}, Alembic, Concurrent I/O), PostgreSQL 16 (\texttt{JSONB}), MySQL (Spatial Indexing), Redis, Protocol Buffers (v3), OAuth 2.0 / JWT.
+    \item \textbf{Frontend \& Web Systems}: TypeScript (Google Readability Certified), Angular 19 (Signals, CDK, Material M3), RxJS, Inline SVG Vector Overlays, WebUSB / WebADB API, IndexedDB, OpenCV.js (Wasm), Tesseract.js.
+    \item \textbf{Cloud, Edge \& Security}: Cloudflare (Workers, Containers, R2, Zero Trust Access RS256 JWT, Rate Limiting), Neon PostgreSQL, AWS (EC2, RDS, S3, CloudFront, Route53, ELB), Docker, Nginx, GitHub Actions CI/CD, Bazel, Pytest.
+\end{itemize}
+
+% ============================================================
+%     SELECTED AI & SYSTEMS PROJECTS
+% ============================================================
+\section{Selected AI \& Systems Projects}
+
+\needspace{6\baselineskip}
+\entryheader{Compliance Agent}{Citation-Grounded Agentic Regulatory Compliance Workspace}{\href{https://compliance-agent.j842671395.workers.dev/}{Live Demo} $|$ \href{https://github.com/Haohaoscreamandrun/compliance_agent}{GitHub}}
+\entrysubheader{Solo Architect \& Full-Stack AI Engineer (FastAPI, Angular 19, PostgreSQL 16, Cloudflare, Gemini)}{2026}
+\begin{itemize}
+    \item {\textbf{Two-Phase Agentic Copilot \& Deterministic Diff}: Architected a two-phase agent loop separating 4 deterministic SQL/Python function-calling tools (on-call Taiwan MOA \texttt{EIR027} lookup across 5 endpoints in $<$1s, APHIA/ACRI checks, cascade diff, crop-usage gap detection) from constrained \texttt{ComplianceAuditReport} JSON synthesis---achieving \textbf{100\% clause recall} over PostgreSQL 16 \texttt{JSONB} without dual-store vector-RAG sync bugs.}
+    \item {\textbf{Chain-of-Grounding Multimodal Parsing \& Eval Harness}: Built an in-RAM \texttt{PyMuPDF} + \texttt{Pillow} WebP pipeline with digital-text fast path, Gemini constrained decoding (\texttt{GroundedField[T]}), APHIA \texttt{GHS01--GHS09} recognition, and timeout/503 multi-model failover; enforced Tier-1 CI gates (\textbf{7/7 passing}, 1.00 F1, \$0) and Tier-2 live VLM benchmarks (\textbf{91.7\%} field accuracy, \textbf{1.00} GHS F1, \textbf{75/75} valid boxes, \$0.0056/run).}
+    \item {\textbf{Interactive Visual Provenance UI}: Engineered an Angular 19 + Material M3 side-by-side diff viewer overlaying inline \texttt{<svg viewBox="0 0 1000 1000">} bounding boxes directly onto rendered pages (\texttt{CLS = 0}, zero JS pixel math), with low-priority image preloading, batch upload, bilingual aliases, and Material billing/quota dialogs.}
+    \item {\textbf{Multi-Tenant Cloud, Edge Security \& SaaS Billing}: Deployed on Cloudflare Workers, Containers, R2, and Neon PostgreSQL via GitHub Actions CI/CD + Alembic migrations, with RS256 Access JWT verification, header sanitization, per-email rate limiting (\textbf{10 req / 60s}), microdollar token metering (5-free-call grant + HTTP 402 cutoff), and idempotent \textbf{NewebPay MPG} checkout (AES-256-CBC / SHA-256).}
 \end{itemize}
 
 % ============================================================
@@ -104,44 +120,44 @@
 % ============================================================
 \section{Work Experience}
 
+\needspace{6\baselineskip}
 \entryheader{Intelligent Manpower Corp.}{Supporting Google, Camera 3A \& Imaging Platform}{Taipei, Taiwan}
 \entrysubheader{Full-Stack Software Engineer}{Nov. 2024--Present}
 \begin{itemize}
     \item {Reduced end-to-end camera image transfer latency by \textbf{76\%--81\%} (from 43--59s down to \textbf{10--11s per image}) by designing and developing a new Angular and Python gRPC web platform that replaced 4 manual command-line and server steps with a streamlined \textbf{single-click browser-to-cloud workflow}.}
-    \item {Eliminated browser out-of-memory errors during large multi-gigabyte uploads, limiting client memory consumption to \textbf{under 105 MB} by designing a three-tier WebUSB-to-HTTP transfer queue with immediate object memory release.}
-    \item {Accelerated dataset indexing and cross-cluster storage transfers for \textbf{thousands of files} across cloud storage and distributed file systems by implementing concurrent Python gRPC pipelines with batch URL retrieval and secure OAuth 2.0 token authorization.}
-    \item {Prevented partial data corruption and redundant uploads across unstable connections, \textbf{eliminating duplicate transfers upon retry} through per-file checkpoint tracking, exponential backoff intervals, and strict gRPC status validation.}
-    \item {Reduced redundant backend server requests during multi-version telemetry and image comparison by developing an Angular Signals reactive state architecture with custom equality comparison and a \textbf{24-hour local IndexedDB client cache}.}
+    \item {Eliminated browser out-of-memory errors during large multi-gigabyte uploads, limiting client memory consumption to \textbf{under 105 MB} by designing a three-tier WebUSB/WebADB-to-HTTP transfer queue with immediate object memory release.}
+    \item {Accelerated dataset indexing and cross-cluster storage transfers for \textbf{thousands of files} across cloud storage and distributed file systems via concurrent Python gRPC pipelines with batch URL retrieval, OAuth 2.0 token authorization, per-file checkpoint resume, and exponential backoff.}
+    \item {Reduced redundant backend server requests during multi-version telemetry and image comparison by developing an Angular Signals reactive state architecture with deterministic pair-ID alignment, custom equality comparison, and a \textbf{24-hour local IndexedDB client cache}.}
     \item {Maintained reliable automated testing and regression protection across \textbf{more than 150 full-stack modules} and earned \textbf{Google TypeScript Readability certification}, creating reusable dependency-injection test suites, Angular CDK component testing harnesses, and isolated Bazel unit tests.}
 \end{itemize}
 
 \vspace{3pt}
 
+\needspace{4\baselineskip}
 \entryheader{WeHelp Software Engineering Bootcamp}{Backend \& Cloud Systems Specialization}{Taipei, Taiwan}
 \entrysubheader{Software Engineer Trainee (Batch \#5)}{Apr. 2024--Sep. 2024}
 \begin{itemize}
     \item {Completed 24 weeks of intensive software engineering training specializing in backend architecture, relational database design, and cloud infrastructure.}
-    \item {Accelerated geospatial parking vacancy queries by \textbf{up to 6 times} in an independently developed Parking Lot Management System (PLMS) by implementing MySQL (AWS RDS) spatial indexing, Redis caching, and Python FastAPI RESTful services deployed using Docker, Nginx, and AWS (EC2, ELB, S3, CloudFront, Route53).}
-    \item {Automated browser-side license plate recognition and real-time vacancy mapping in PLMS by integrating \textbf{OpenCV.js (WebAssembly)} image preprocessing, Tesseract.js OCR, Google Maps API, and JWT role-based administrator authentication.}
-    \item {Engineered relational database schemas, RESTful MVC endpoints, third-party payment integration (TapPay SDK), and dynamic client-side loading.}
+    \item {Engineered full-stack web services with Python FastAPI, MySQL spatial indexing (\textbf{up to 6x} geospatial query speedup), Redis caching, JWT role-based authentication, OpenCV.js (WebAssembly) / Tesseract.js OCR, and TapPay SDK deployed via Docker, Nginx, and AWS (EC2, RDS, ELB, S3, CloudFront, Route53).}
 \end{itemize}
 
 \vspace{3pt}
 
+\needspace{4\baselineskip}
 \entryheader{ActiveHire}{Supporting Corteva Agriscience \& BASF Taiwan}{Taipei, Taiwan}
 \entrysubheader{Regulatory \& Import Tolerance Specialist}{Feb. 2020--Apr. 2024}
 \begin{itemize}
-    \item {Spearheaded multi-site experimental trial data pipelines, compliance datasets, and quantitative research protocols for crop protection products (including Adavelt\texttrademark{}), coordinating project lifecycle execution with international regulatory and engineering teams across Corteva Agriscience.}
+    \item {Spearheaded end-to-end regulatory project management, new product registrations, label/crop extensions, global Safety Data Sheet (SDS) labeling compliance, and multi-site experimental trial data pipelines (including Adavelt\texttrademark{}) with international teams at Corteva Agriscience.}
     \item {Managed government communications, regulatory data submissions, and operational compliance procedures to ensure product registration and regulatory standards for BASF Agricultural Solutions.}
 \end{itemize}
 
 \vspace{3pt}
 
+\needspace{4\baselineskip}
 \entryheader{TECHS TECH Co., Ltd.}{Agricultural Biotechnology \& Environmental Systems}{Kaohsiung, Taiwan}
 \entrysubheader{Data \& Research Analyst (Industrial Machine Data)}{Oct. 2018--Jan. 2020}
 \begin{itemize}
-    \item {Harvested industrial fermentation machine sensor data via USB interfaces and developed R programs for data cleaning, statistical modeling, and visualization to analyze critical temperature logs and detect operational anomalies.}
-    \item {Optimized product formulations and manufacturing efficiency, verifying performance across \textbf{more than 15 experimental trial groups} through multivariate statistical analysis and parameter optimization.}
+    \item {Harvested industrial fermentation machine sensor data via USB interfaces; developed R pipelines for anomaly detection and multivariate parameter optimization across \textbf{more than 15 experimental trial groups}.}
 \end{itemize}
 
 % ============================================================
@@ -149,29 +165,27 @@
 % ============================================================
 \section{Education}
 
+\needspace{4\baselineskip}
 \entryheader{National Taiwan University (NTU)}{}{Taipei, Taiwan}
 \entrysubheader{Master of Science (M.S.), Horticulture and Landscape Architecture}{Sep. 2016--Jul. 2018}
 \begin{itemize}
-    \item \textbf{GPA}: \textbf{3.98 / 4.00} (49 credits) $|$ Focus: Plant Physiology / Crop Molecular Breeding.
-    \item \textbf{Honor}: \textbf{Know-You Social Welfare Foundation Academic Scholarship}.
+    \item \textbf{GPA}: \textbf{3.98 / 4.00} (49 credits) $|$ Focus: Plant Physiology / Crop Molecular Breeding; Know-You Social Welfare Foundation Academic Scholarship.
     \item \textbf{Entrepreneurship}: Co-Founder, Cross Melon (\textbf{NTU Garage Incubator}, 2016--2017) --- designed sensor-based automated environmental control systems for hydroponic plant growth.
-    \item \textbf{Publication}: Chen, H. and H. S. Lo (2017). Effect of nutrient temperature on growth and development of deep flow technique hydroponic netted melon. \textit{J. Taiw. Soc. Hortic. Sci.} 64: 276--277.
 \end{itemize}
 
 \vspace{3pt}
 
+\needspace{3\baselineskip}
 \entryheader{National Chung Hsing University (NCHU)}{}{Taichung, Taiwan}
 \entrysubheader{Bachelor of Science (B.S.), Horticulture}{Sep. 2012--Jul. 2016}
 \begin{itemize}
-    \item \textbf{GPA}: \textbf{3.85 / 4.00} (154 credits).
-    \item \textbf{Internship}: Yu, Su-May's Lab, Institute of Molecular Biology, Academia Sinica.
-    \item \textbf{Leadership}: Deputy Director, International Agriculture Service Mission, NCHU.
+    \item \textbf{GPA}: \textbf{3.85 / 4.00} (154 credits); Research Intern, Institute of Molecular Biology, Academia Sinica (Yu, Su-May Lab); Deputy Director, International Agriculture Service Mission.
 \end{itemize}
 
 % ============================================================
-%     SKILLS, CERTIFICATIONS \& PUBLICATIONS
+%     CERTIFICATIONS, LANGUAGES \& PUBLICATIONS
 % ============================================================
-\section{Skills, Certifications \& Publications}
+\section{Certifications, Languages \& Publications}
 \begin{itemize}
     \item \textbf{Certifications}: Google TypeScript Readability Reviewer, TOEIC Gold Certificate (Score: 910/990), IELTS (Overall: 6.5).
     \item \textbf{Languages}: English (Professional working proficiency / TOEIC 910 Gold), Mandarin (Native), Taiwanese.

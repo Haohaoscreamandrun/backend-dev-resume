@@ -124,9 +124,8 @@
   /** @type {Record<string, any>} */
   const constants = root.ResumeConstants || {};
 
-  const PLMS_DEMO_URL = constants.PLMS_DEMO_URL || "https://parkinglot.haohaoscreamandrun.online/";
-  const PLMS_GITHUB_URL = constants.PLMS_GITHUB_URL || "https://github.com/Haohaoscreamandrun/ParkingLotManagementSystem";
-  const PLMS_BACKEND_STRUCTURE_IMG = constants.PLMS_BACKEND_STRUCTURE_IMG || "./src/backend-structure.png";
+  const COMPLIANCE_AGENT_DEMO_URL = constants.COMPLIANCE_AGENT_DEMO_URL || "https://compliance-agent.j842671395.workers.dev/";
+  const COMPLIANCE_AGENT_GITHUB_URL = constants.COMPLIANCE_AGENT_GITHUB_URL || "https://github.com/Haohaoscreamandrun/compliance_agent";
 
   // ============================================================================
   // English Dataset (en)
@@ -134,8 +133,8 @@
 
   /** @type {UIText} */
   const EN_UI_TEXT = Object.freeze({
-    profileSubtitle: "Full-Stack Software Engineer (TypeScript / Angular / Python / gRPC)",
-    summary: "Full-Stack Software Engineer with 2+ years of production web engineering experience, complemented by 5+ years of enterprise project execution and industrial data analysis. Architected high-throughput browser-to-cloud data transfer systems and reactive visual comparison tools supporting Google Camera 3A across Angular Signals, TypeScript, Python gRPC, and WebUSB, reducing data transfer latency by **76%–81%**. Certified **Google TypeScript Readability** reviewer with professional expertise spanning modern reactive frontend interfaces, distributed RPC services, and cloud architectures.",
+    profileSubtitle: "Full-Stack & Applied AI Engineer (Python / TypeScript / Agentic Systems)",
+    summary: "Full-Stack & Applied AI Engineer with 2+ years of production web and distributed systems experience supporting Google Camera 3A platforms (Angular, TypeScript, Python gRPC, WebUSB), complemented by 5+ years of enterprise regulatory compliance and industrial data analysis. Architected and deployed **Compliance Agent**, a live multi-tenant, citation-grounded agentic AI workspace (Google Gemini, FastAPI, PostgreSQL 16 JSONB, Angular 19, Cloudflare Workers/Containers/R2) verified by automated offline and live VLM benchmarks (**100% clause recall**, **1.00 GHS F1**). Reduced production camera data transfer latency by **76%–81%** and earned **Google TypeScript Readability** certification.",
     downloadCv: "Download CV",
     skillSet: "Skill Set",
     information: "Information",
@@ -150,47 +149,47 @@
   /** @type {readonly SkillColumn[]} */
   const EN_SKILLS_DATA = Object.freeze([
     {
-      category: "Languages",
+      category: "AI & Agentic Systems",
       items: [
-        "TypeScript",
-        "Python 3",
-        "JavaScript (ES6+)",
-        "SQL (MySQL)",
-        "HTML5 / CSS3",
-        "R",
+        "Google Gemini (Multimodal)",
+        "Agentic Tool Calling",
+        "Constrained JSON (Pydantic)",
+        "Visual Grounding (box_2d)",
+        "LLM Failover & Evals",
+        "Deterministic Diffing",
       ],
     },
     {
-      category: "Frontend & Web Systems",
+      category: "Backend & Data",
       items: [
-        "Angular (Signals, CDK)",
-        "RxJS",
-        "WebUSB / WebADB API",
-        "IndexedDB",
-        "Semantic CSS / Bootstrap",
-        "OpenCV.js / Tesseract.js",
-      ],
-    },
-    {
-      category: "Backend & Distributed",
-      items: [
-        "Python (gRPC, FastAPI)",
+        "Python 3 (FastAPI, gRPC)",
+        "PostgreSQL 16 (JSONB)",
+        "SQLAlchemy 2.0 / Alembic",
         "Protocol Buffers (v3)",
-        "Concurrent I/O",
-        "MySQL (Spatial Indexing)",
-        "Redis",
+        "MySQL / Redis",
         "OAuth 2.0 / JWT",
       ],
     },
     {
-      category: "Cloud, DevOps & Tools",
+      category: "Frontend & Web",
       items: [
-        "AWS (EC2, RDS, S3, CloudFront)",
-        "Docker / Nginx",
-        "Linux (Ubuntu)",
-        "Bazel",
-        "Git / Gerrit",
-        "Automated Test Suites",
+        "TypeScript (Readability)",
+        "Angular 19 (Signals, M3)",
+        "RxJS / Angular CDK",
+        "WebUSB / WebADB API",
+        "Inline SVG Overlays",
+        "IndexedDB / HTML5 / CSS3",
+      ],
+    },
+    {
+      category: "Cloud & DevOps",
+      items: [
+        "Cloudflare Workers / R2",
+        "Cloudflare Access (RS256)",
+        "Neon Postgres / AWS",
+        "Docker / Nginx / Linux",
+        "GitHub Actions / Bazel",
+        "Pytest / Git / Gerrit",
       ],
     },
   ]);
@@ -247,7 +246,7 @@
         "Eliminated browser out-of-memory errors during large multi-gigabyte uploads, limiting client memory consumption to **under 105 MB** by designing a three-tier WebUSB-to-HTTP transfer queue with immediate object memory release.",
         "Accelerated dataset indexing and cross-cluster storage transfers for **thousands of files** across cloud storage and distributed file systems by implementing concurrent Python gRPC pipelines with batch URL retrieval and secure OAuth 2.0 token authorization.",
         "Prevented partial data corruption and redundant uploads across unstable connections, **eliminating duplicate transfers upon retry** through per-file checkpoint tracking, exponential backoff intervals, and strict gRPC status validation.",
-        "Reduced redundant backend server requests during multi-version telemetry and image comparison by developing an Angular Signals reactive state architecture with custom equality comparison and a **24-hour local IndexedDB client cache**.",
+        "Reduced redundant backend server requests during multi-version telemetry and image comparison by developing an Angular Signals reactive state architecture with deterministic pair-ID alignment, custom equality comparison, and a **24-hour local IndexedDB client cache**.",
         "Maintained reliable automated testing and regression protection across **more than 150 full-stack modules** and earned **Google TypeScript Readability certification**, creating reusable dependency-injection test suites, Angular CDK component testing harnesses, and isolated Bazel unit tests.",
       ],
     },
@@ -260,9 +259,7 @@
       logoStyle: "background-size: 70%; background-color: white; mix-blend-mode: normal;",
       bullets: [
         "Completed 24 weeks of intensive software engineering training specializing in backend architecture, relational database design, and cloud infrastructure.",
-        "Accelerated geospatial parking vacancy queries by **up to 6 times** in an independently developed Parking Lot Management System (PLMS) by implementing MySQL (AWS RDS) spatial indexing, Redis caching, and Python FastAPI RESTful services deployed using Docker, Nginx, and AWS (EC2, ELB, S3, CloudFront, Route53).",
-        "Automated browser-side license plate recognition and real-time vacancy mapping in PLMS by integrating **OpenCV.js (WebAssembly)** image preprocessing, Tesseract.js OCR, Google Maps API, and JWT role-based administrator authentication.",
-        "Engineered relational database schemas, RESTful MVC endpoints, third-party payment integration (TapPay SDK), and dynamic client-side loading.",
+        "Engineered full-stack web services with Python FastAPI, MySQL spatial indexing (**up to 6x** geospatial query speedup), Redis caching, JWT role-based authentication, OpenCV.js (WebAssembly) / Tesseract.js OCR, and TapPay SDK deployed via Docker, Nginx, and AWS (EC2, RDS, ELB, S3, CloudFront, Route53).",
       ],
     },
     {
@@ -272,7 +269,7 @@
       duration: "Feb 2020 – Apr 2024",
       logoClass: "bg-activehire-logo",
       bullets: [
-        "Spearheaded multi-site experimental trial data pipelines, compliance datasets, and quantitative research protocols for crop protection products (including Adavelt™), coordinating project lifecycle execution with international regulatory and engineering teams across Corteva Agriscience.",
+        "Spearheaded end-to-end regulatory project management, new product registrations, label/crop extensions, global Safety Data Sheet (SDS) labeling compliance, and multi-site experimental trial data pipelines (including Adavelt™) with international regulatory and engineering teams at Corteva Agriscience.",
         "Managed government communications, regulatory data submissions, and operational compliance procedures to ensure product registration and regulatory standards for BASF Agricultural Solutions.",
       ],
     },
@@ -291,6 +288,42 @@
 
   /** @type {readonly ProjectItem[]} */
   const EN_PROJECTS_DATA = Object.freeze([
+    {
+      name: "Compliance Agent — Citation-Grounded AI Regulatory Workspace",
+      isFeatured: true,
+      category: "Applied AI & Multi-Tenant SaaS",
+      type: "Solo Full-Stack AI Project",
+      duration: "2026 (Live in Production)",
+      logoClass: "bg-compliance-logo",
+      logoIcon: "fa-solid fa-shield-halved",
+      description: "Production-deployed, multi-tenant AI regulatory compliance workspace for agrochemical and specialty chemical Regulatory Affairs teams. Automates bilingual cross-checking across LoA/MoC certificates, 16-section GHS MSDSs, 3-page statutory labels, and live Taiwan government registries (MOA EIR027, APHIA, ACRI) with interactive [doc_id, page, box_2d] visual provenance and a zero-login public demo (農藥進99001).",
+      skillSections: [
+        {
+          heading: "Agentic AI, Multimodal Parsing & Evals",
+          items: [
+            "Architected a two-phase agent loop separating 4 deterministic SQL/Python function-calling tools (on-call Taiwan MOA EIR027 lookup across 5 endpoints in **<1s**, APHIA/ACRI regulatory checks, cascade diff, crop-usage gap detection) from constrained ComplianceAuditReport JSON synthesis — achieving **100% clause recall** over PostgreSQL 16 JSONB without dual-store vector-RAG sync bugs.",
+            "Built an in-RAM PyMuPDF + Pillow WebP pipeline with digital-text fast path and Google Gemini constrained decoding (GroundedField ordering verbatim text → value → page → box_2d), official APHIA GHS01–GHS09 reference legend attachment, and automatic timeout/503 multi-model failover.",
+            "Built a two-tier evaluation harness: Tier-1 offline CI gates (**7/7 scenarios passing**, **1.00** precision/recall/F1 and citation grounding at **$0 / <5s**) plus Tier-2 live VLM benchmark (**91.7%** field accuracy, **1.00** GHS/H-code F1, **75/75** valid 0–1000 bounding boxes, **100%** E2E recall at **$0.0056/run**).",
+          ],
+        },
+        {
+          heading: "Frontend Visual Provenance UI",
+          items: [
+            "Engineered an Angular 19 + Material M3 framed-sheet Light/Dark side-by-side diff viewer overlaying inline SVG (viewBox 0 0 1000 1000) bounding boxes directly onto rendered pages (**CLS = 0**, zero JS pixel math), with zoom/magnifier, low-priority image preloading, batch upload, and bilingual entity alias management.",
+            "Built a Material billing and quota workspace displaying shared company wallet balance, HTTP 402 paywall flow, and Cloudflare Access session-expiry auto-reauth.",
+          ],
+        },
+        {
+          heading: "Multi-Tenant Cloud, Edge Security & SaaS Billing",
+          items: [
+            "Deployed on Cloudflare Workers, Containers, R2, and Neon PostgreSQL 16 with GitHub Actions CI/CD + Alembic migrations, Worker observability, edge RS256 Cloudflare Access JWT verification (with JWKS cooldown), anti-spoofing header sanitization, tenant-namespaced R2 storage, and per-email Gemini rate limiting (**10 req / 60s**).",
+            "Engineered a shared company billing wallet and usage ledger metering per-call Gemini token costs in USD microdollars (**5-free-call** grant + HTTP 402 cutoff) integrated with NewebPay MPG hosted checkout (AES-256-CBC / SHA-256 signing, idempotent notify/return crediting, and path-scoped Access bypass).",
+          ],
+        },
+      ],
+      demoUrl: COMPLIANCE_AGENT_DEMO_URL,
+      githubUrl: COMPLIANCE_AGENT_GITHUB_URL,
+    },
     {
       name: "Camera 3A Data Transfer & Telemetry Platform (Supporting Google)",
       isFeatured: true,
@@ -345,46 +378,6 @@
       isInternal: true,
       internalNote: "Google Internal Platform (Proprietary)",
     },
-    {
-      name: "Parking Lot Management System",
-      isFeatured: true,
-      category: "Automated parking solution",
-      type: "Personal project",
-      duration: "Sep 2024",
-      logoClass: "bg-parkinglot-logo",
-      description: "PLMS offers comprehensive parking lot management with administrative tools and online payment options, allowing users to view real-time vacancy information via an interactive map.",
-      skillSections: [
-        {
-          heading: "Backend Skills",
-          items: [
-            "Designed RESTful APIs following the MVC pattern to separate concerns and improve system maintainability.",
-            "Configured custom domain and managed DNS routing using AWS Route53.",
-            "Developed backend APIs using Python and FastAPI with automated interactive API documentation.",
-            "Implemented JWT tokens for secure administrator authentication and authorization.",
-            "Optimized database queries using MySQL spatial indexing on AWS RDS, improving search performance by **up to 6 times**.",
-            "Deployed containerized services on AWS EC2 using Docker, with high-performance caching provided by Redis.",
-            "Configured Nginx as a reverse proxy with automated SSL certificate management.",
-            "Configured an AWS Elastic Load Balancer to distribute traffic dynamically and maintain high availability.",
-            "Managed secure image storage on AWS S3 with presigned URLs and accelerated global delivery using AWS CloudFront.",
-          ],
-        },
-        {
-          heading: "Frontend Skills",
-          items: [
-            "Designed a responsive user interface using Bootstrap.",
-            "Integrated Google Maps API to provide interactive parking lot location services.",
-            "Employed **OpenCV.js (WebAssembly)** for client-side image preprocessing and Tesseract.js for optical character recognition.",
-          ],
-        },
-      ],
-      image: {
-        src: PLMS_BACKEND_STRUCTURE_IMG,
-        alt: "Parking Lot Management System Architecture",
-        containerClass: "max-w-xl mx-auto",
-      },
-      demoUrl: PLMS_DEMO_URL,
-      githubUrl: PLMS_GITHUB_URL,
-    },
   ]);
 
   // ============================================================================
@@ -393,8 +386,8 @@
 
   /** @type {UIText} */
   const ZH_UI_TEXT = Object.freeze({
-    profileSubtitle: "全端軟體工程師 (TypeScript / Angular / Python / gRPC)",
-    summary: "具備 2 年以上正式線上 Web 系統工程實戰經驗之全端軟體工程師，並擁有逾 5 年企業專案管理與工業數據分析之扎實歷練。專注於支援 Google Camera 3A 之高輸送量瀏覽器至雲端資料傳輸系統與響應式視覺比對平台，技術涵蓋 Angular Signals、TypeScript、Python gRPC 與 WebUSB，成功將端到端資料傳輸延遲降低 **76%–81%**。持有 **Google TypeScript Readability (可讀性認證)**，專精於現代響應式前端介面架構、分散式 RPC 服務與高可用雲端系統設計。",
+    profileSubtitle: "全端與應用 AI 工程師 (Python / TypeScript / Agentic Systems)",
+    summary: "具備 2 年以上正式線上 Web 與分散式系統工程實戰經驗之全端與應用 AI 工程師，曾支援 Google Camera 3A 影像平台開發（Angular、TypeScript、Python gRPC、WebUSB），並擁有逾 5 年跨國法規合規與工業數據分析歷練。獨立架構並上線多租戶 AI 法規合規平台 **Compliance Agent**（Google Gemini、FastAPI、PostgreSQL 16 JSONB、Angular 19、Cloudflare Workers/Containers/R2），建置離線回歸與線上多模態 VLM 評測基準（**100% 條文召回率**、**1.00 GHS F1**）；於相機影像平台將端到端傳輸延遲降低 **76%–81%**，並持有 **Google TypeScript Readability (可讀性認證)**。",
     downloadCv: "下載 PDF 履歷",
     skillSet: "專業技能",
     information: "基本資訊",
@@ -409,47 +402,47 @@
   /** @type {readonly SkillColumn[]} */
   const ZH_SKILLS_DATA = Object.freeze([
     {
-      category: "程式語言 (Languages)",
+      category: "AI 與代理系統 (Agentic AI)",
       items: [
-        "TypeScript",
-        "Python 3",
-        "JavaScript (ES6+)",
-        "SQL (MySQL)",
-        "HTML5 / CSS3",
-        "R",
+        "Google Gemini (多模態)",
+        "Agentic Tool Calling",
+        "Constrained JSON (Pydantic)",
+        "視覺座標定位 (box_2d)",
+        "LLM 容錯切換與評測 (Evals)",
+        "決定性差異比對 (Diffing)",
+      ],
+    },
+    {
+      category: "後端與資料庫 (Backend)",
+      items: [
+        "Python 3 (FastAPI, gRPC)",
+        "PostgreSQL 16 (JSONB)",
+        "SQLAlchemy 2.0 / Alembic",
+        "Protocol Buffers (v3)",
+        "MySQL / Redis",
+        "OAuth 2.0 / JWT",
       ],
     },
     {
       category: "前端與 Web 系統 (Frontend)",
       items: [
-        "Angular (Signals, CDK)",
-        "RxJS",
+        "TypeScript (Readability)",
+        "Angular 19 (Signals, M3)",
+        "RxJS / Angular CDK",
         "WebUSB / WebADB API",
-        "IndexedDB",
-        "Semantic CSS / Bootstrap",
-        "OpenCV.js / Tesseract.js",
+        "Inline SVG 向量標註",
+        "IndexedDB / HTML5 / CSS3",
       ],
     },
     {
-      category: "後端與分散式系統 (Backend)",
+      category: "雲端與維運 (Cloud & DevOps)",
       items: [
-        "Python (gRPC, FastAPI)",
-        "Protocol Buffers (v3)",
-        "並行 I/O 處理 (Concurrent I/O)",
-        "MySQL 空間索引 (Spatial Indexing)",
-        "Redis",
-        "OAuth 2.0 / JWT",
-      ],
-    },
-    {
-      category: "雲端架構、維運與工具 (DevOps)",
-      items: [
-        "AWS (EC2, RDS, S3, CloudFront)",
-        "Docker / Nginx",
-        "Linux (Ubuntu)",
-        "Bazel",
-        "Git / Gerrit",
-        "自動化測試套件 (Automated Test Suites)",
+        "Cloudflare Workers / R2",
+        "Cloudflare Access (RS256)",
+        "Neon Postgres / AWS",
+        "Docker / Nginx / Linux",
+        "GitHub Actions / Bazel",
+        "Pytest / Git / Gerrit",
       ],
     },
   ]);
@@ -506,7 +499,7 @@
         "設計三層式 WebUSB 至 HTTP 傳輸佇列架構，搭配即時物件記憶體釋放機制，徹底解決多 GB 大容量上傳時的瀏覽器記憶體崩潰問題，將客戶端記憶體佔用嚴密限制於 **105 MB 以內**。",
         "實作 Python gRPC 高並行資料處理管線，整合批次 URL 檢索與安全 OAuth 2.0 憑證授權機制，加速雲端儲存與跨叢集分散式檔案系統間**數千筆檔案**的索引與遷移作業。",
         "建立單檔 Checkpoint 斷點續傳追蹤、指數退避重試機制與嚴格 gRPC 狀態檢驗，避免不穩定網路環境下的資料損毀與重複上傳，**確保重試過程零重複傳輸**。",
-        "採用 Angular Signals 響應式狀態架構搭配自訂物件比對與 **24 小時本機 IndexedDB 快取**，消除多版本遙測數據與影像比對時對後端伺服器的冗餘請求。",
+        "採用 Angular Signals 響應式狀態架構搭配決定性配對 ID 對齊、自訂物件比對與 **24 小時本機 IndexedDB 快取**，消除多版本遙測數據與影像比對時對後端伺服器的冗餘請求。",
         "為全系統**超過 150 個全端模組**建構高可靠度自動化測試與回歸防護網，並獲取 **Google TypeScript Readability (可讀性認證)**；打造可重用依賴注入測試套件、Angular CDK 元件測試 Harness 及獨立 Bazel 單元測試。",
       ],
     },
@@ -519,9 +512,7 @@
       logoStyle: "background-size: 70%; background-color: white; mix-blend-mode: normal;",
       bullets: [
         "完成為期 24 週的高強度軟體工程實戰訓練，專攻後端架構設計、關聯式資料庫規劃與雲端基礎設施部署。",
-        "獨立開發「停車場即時管理系統 (PLMS)」，導入 MySQL (AWS RDS) 空間索引、Redis 高效快取與 Python FastAPI RESTful 服務，搭配 Docker、Nginx 與 AWS (EC2, ELB, S3, CloudFront, Route53)，將地理空間空位查詢效能提升**高達 6 倍**。",
-        "整合 **OpenCV.js (WebAssembly)** 影像前處理、Tesseract.js 光學字元辨識、Google Maps API 與基於 JWT 之角色權限控管 (RBAC)，實現瀏覽器端車牌自動辨識與即時空位地圖導航。",
-        "獨立規劃關聯式資料庫 Schema、RESTful MVC API 端點、整合第三方支付金流 (TapPay SDK) 與前端動態載入體驗。",
+        "以 Python FastAPI、MySQL 空間索引（地理空間查詢效能提升**高達 6 倍**）、Redis 快取、JWT 角色權限控管 (RBAC)、OpenCV.js (WebAssembly) / Tesseract.js OCR 與 TapPay SDK 打造全端 Web 服務，並透過 Docker、Nginx 與 AWS (EC2, RDS, ELB, S3, CloudFront, Route53) 完成部署。",
       ],
     },
     {
@@ -531,7 +522,7 @@
       duration: "2020 年 2 月 – 2024 年 4 月",
       logoClass: "bg-activehire-logo",
       bullets: [
-        "主導植保產品 (包含 Adavelt™) 多試驗點田間試驗數據管線、法規合規資料集與量化研發實驗標準，跨國協同 Corteva Agriscience 全球法規科學與工程團隊推進專案生命週期。",
+        "主導植保產品（包含 Adavelt™）端到端法規專案執行、新產品登記、標示與作物範圍延伸、全球安全資料表 (SDS) 合規更新及多試驗點田間數據管線，跨國協同 Corteva Agriscience 全球法規科學與工程團隊推進專案生命週期。",
         "統籌主管機關溝通、法規數據呈審及營運合規程序，確保 BASF 農業解決方案產品順利通過審查並符合官方登記標準。",
       ],
     },
@@ -550,6 +541,42 @@
 
   /** @type {readonly ProjectItem[]} */
   const ZH_PROJECTS_DATA = Object.freeze([
+    {
+      name: "Compliance Agent — 可驗證視覺佐證 AI 法規合規審查平台",
+      isFeatured: true,
+      category: "應用 AI 與多租戶 SaaS 平台",
+      type: "獨立全端 AI 系統專案",
+      duration: "2026 年（正式上線運行）",
+      logoClass: "bg-compliance-logo",
+      logoIcon: "fa-solid fa-shield-halved",
+      description: "專為農藥與特用化學品法規事務（RA）團隊打造並正式上線之多租戶 AI 合規審查平台。自動比對雙語原廠授權/變更證明 (LoA / MoC)、16 章節 GHS MSDS、法定三頁式標示與台灣政府即時資料庫（農業部 EIR027、防檢署 APHIA、農藥所 ACRI），提供可點擊跳轉至 [doc_id, page, box_2d] 原圖標註的視覺佐證與免登入公開展示（農藥進99001）。",
+      skillSections: [
+        {
+          heading: "代理式 AI、多模態解析與評測基準",
+          items: [
+            "設計雙階段代理迴圈（Two-Phase Agent Loop），將 4 項決定性 SQL/Python 工具呼叫（農業部 EIR027 五端點 **1 秒內**即時檢索、APHIA/ACRI 法規核對、級聯差異比對、未登載使用範圍比對）與受限結構化 JSON 合成（ComplianceAuditReport）分離，於 PostgreSQL 16 JSONB 上達成 **100% 條文召回率**且無雙資料庫向量同步誤差。",
+            "建置記憶體內 PyMuPDF + Pillow WebP 處理管線與純文字快速通道，結合 Google Gemini 受限解碼（GroundedField 依序輸出原文 → 數值 → 頁次 → box_2d 座標）、防檢署 GHS01–GHS09 標準圖示對照，以及逾時/503 多模型自動容錯切換。",
+            "建立雙層自動化評測機制：Tier-1 離線 CI 回歸門檻（**7/7 情境全數通過**，精確率/召回率/F1 與引用佐證皆達 **1.00**，**$0 / <5 秒**）及 Tier-2 線上多模態 VLM 基準測試（欄位準確率 **91.7%**、GHS/H-Code F1 **1.00**、**75/75** 合法 0–1000 邊界框、端到端召回率 **100%**，單次成本 **$0.0056**）。",
+          ],
+        },
+        {
+          heading: "前端視覺佐證介面",
+          items: [
+            "以 Angular 19 + Material M3 打造淺色/深色主題並排差異檢視器，將行內 SVG（viewBox 0 0 1000 1000）座標框直接疊加於渲染頁面（**CLS = 0**，零 JS 像素換算），支援局部放大鏡檢視、低優先序影像預載、批次多檔上傳與雙語公司別名管理。",
+            "開發 Material 計費與額度管理介面，即時呈現企業共享錢包餘額、HTTP 402 付費牆引導及 Cloudflare Access 工作階段逾時自動重新驗證。",
+          ],
+        },
+        {
+          heading: "多租戶雲端架構、邊緣安全與 SaaS 金流",
+          items: [
+            "部署於 Cloudflare Workers、Containers、R2 與 Neon PostgreSQL 16，串接 GitHub Actions CI/CD 與 Alembic 自動遷移、Worker 可觀測性、邊緣 RS256 Cloudflare Access JWT 驗證（含 JWKS 冷卻防護）、防偽造標頭清洗、租戶隔離 R2 儲存路徑，以及每信箱 Gemini API 速率限制（**10 次 / 60 秒**）。",
+            "建置企業共享計費錢包與用量帳本（Usage Ledger），以美金微元（microdollars）精準計量每次 Gemini Token 成本（提供 **5 次免費額度**與 HTTP 402 截止保護），並整合藍新金流 NewebPay MPG 託管結帳（AES-256-CBC / SHA-256 簽章、冪等 Notify/Return 入帳與限定路徑 Access 豁免）。",
+          ],
+        },
+      ],
+      demoUrl: COMPLIANCE_AGENT_DEMO_URL,
+      githubUrl: COMPLIANCE_AGENT_GITHUB_URL,
+    },
     {
       name: "Camera 3A 資料傳輸與遙測平台 (支援 Google)",
       isFeatured: true,
@@ -603,46 +630,6 @@
       ],
       isInternal: true,
       internalNote: "Google 內部機密系統 (Proprietary)",
-    },
-    {
-      name: "停車場即時管理系統 (PLMS)",
-      isFeatured: true,
-      category: "智慧停車解決方案",
-      type: "個人全端專案",
-      duration: "2024 年 9 月",
-      logoClass: "bg-parkinglot-logo",
-      description: "PLMS 提供整合管理員維運工具與線上支付功能的完整停車場管理平台，使用者可透過互動式地圖即時掌握剩餘車位與車牌識別導航。",
-      skillSections: [
-        {
-          heading: "後端技術",
-          items: [
-            "遵循 MVC 設計模式打造 RESTful API，實現高內聚低耦合之系統架構與可維護性。",
-            "使用 AWS Route53 配置自訂網域名稱並管理全域 DNS 路由。",
-            "以 Python 與 FastAPI 框架開發高效能後端 API，並自動產生互動式 API 文件。",
-            "整合 JWT (JSON Web Token) 機制，落實安全的管理員身份驗證與角色權限控管。",
-            "運用 AWS RDS (MySQL) 空間索引 (Spatial Indexing) 優化地理空間查詢，使周邊空位檢索效能提升**高達 6 倍**。",
-            "採用 Docker 容器化技術將服務部署於 AWS EC2，並導入 Redis 實現高命中率資料快取。",
-            "配置 Nginx 反向代理伺服器與 SSL 憑證自動化管理，保障全站傳輸安全。",
-            "建置 AWS Elastic Load Balancer (ELB) 動態分配流量，確保系統高可用性 (High Availability)。",
-            "利用 AWS S3 搭配 Presigned URL 安全託管影像儲存，並藉由 AWS CloudFront CDN 加速全球靜態資源分發。",
-          ],
-        },
-        {
-          heading: "前端技術",
-          items: [
-            "運用 Bootstrap 打造兼具行動端與桌面端相容性之響應式使用者介面 (RWD)。",
-            "整合 Google Maps API 提供流暢之互動式停車場地圖定位與標記服務。",
-            "導入 **OpenCV.js (WebAssembly)** 於瀏覽器端執行影像前處理，並結合 Tesseract.js 實現車牌光學字元辨識 (OCR)。",
-          ],
-        },
-      ],
-      image: {
-        src: PLMS_BACKEND_STRUCTURE_IMG,
-        alt: "停車場即時管理系統架構圖 (PLMS Architecture)",
-        containerClass: "max-w-xl mx-auto",
-      },
-      demoUrl: PLMS_DEMO_URL,
-      githubUrl: PLMS_GITHUB_URL,
     },
   ]);
 
